@@ -1,0 +1,39 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Hammer time",
+		"description": "Hammer time Behavior Pack",
+		"uuid": "45b77619-b2e6-bab4-8f22-7b13b67566b5",
+		"version": [1, 2, 0],
+		"min_engine_version": [1, 21, 0]
+	},
+	"metadata": {
+		"authors": ["Josuhaz"]
+	},
+	"modules": [
+		{
+			"description": "Hammer time data",
+			"type": "data",
+			"uuid": "b5e8c4d6-3f7a-4e9b-8c2d-1a6f9e3b7c4d",
+			"version": [1, 2, 0]
+		},
+		{
+			"description": "Hammer time scripts",
+			"type": "script",
+			"language": "javascript",
+			"uuid": "c6f9d5e7-4a8b-5f0c-9d3e-2b7a0f4c8e5f",
+			"entry": "scripts/main.js",
+			"version": [1, 2, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.2.0"
+		},
+		{
+			"uuid": "958f5979-ed67-97f5-c870-69710f32d361",
+			"version": [1, 2, 0]
+		}
+	]
+}

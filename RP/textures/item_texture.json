@@ -1,0 +1,22 @@
+{
+	"texture_data": {
+		"stone_hammer": {
+			"textures": "textures/items/stone_hammer.png"
+		},
+		"copper_hammer": {
+			"textures": "textures/items/copper_hammer.png"
+		},
+		"gold_hammer": {
+			"textures": "textures/items/gold_hammer.png"
+		},
+		"iron_hammer": {
+			"textures": "textures/items/iron_hammer.png"
+		},
+		"diamond_hammer": {
+			"textures": "textures/items/diamond_hammer.png"
+		},
+		"netherite_hammer": {
+			"textures": "textures/items/netherite_hammer.png"
+		}
+	}
+}

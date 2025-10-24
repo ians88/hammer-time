@@ -1,0 +1,49 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:item": {
+		"description": {
+			"identifier": "hammer_time:copper_hammer",
+			"menu_category": {
+				"category": "equipment"
+			}
+		},
+		"components": {
+			"hammer_time:copper_hammer": {},
+			"minecraft:max_stack_size": 1,
+			"minecraft:hand_equipped": true,
+			"minecraft:icon": "copper_hammer",
+			"minecraft:damage": 5,
+			"minecraft:mining_speed": 1,
+			"minecraft:tags": {
+				"tags": ["hammer_time:hammer"]
+			},
+			"minecraft:enchantable": {
+				"slot": "pickaxe",
+				"value": 13
+			},
+			"minecraft:durability": {
+				"max_durability": 318
+			},
+			"minecraft:repairable": {
+				"repair_items": [
+					{
+						"items": ["copper_ingot"],
+						"repair_amount": 80
+					}
+				]
+			},
+			"minecraft:digger": {
+				"use_efficiency": true,
+				"destroy_speeds": [
+					{
+						"block": {
+							"tags": "q.any_tag('stone', 'metal', 'stone_pick_diggable', 'minecraft:is_pickaxe_item_destructible') && !q.any_tag('minecraft:iron_tier_destructible', 'minecraft:diamond_tier_destructible')"
+						},
+						"speed": 5
+					}
+				]
+			}
+		}
+	}
+}
+

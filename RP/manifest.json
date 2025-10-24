@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Hammer time",
+		"description": "Hammer time Resource Pack",
+		"uuid": "958f5979-ed67-97f5-c870-69710f32d361",
+		"version": [1, 2, 0],
+		"min_engine_version": [1, 21, 0]
+	},
+	"metadata": {
+		"authors": ["Josuhaz"],
+		"generated_with": {
+			"blockbench_item_wizard": ["1.2.2"]
+		}
+	},
+	"modules": [
+		{
+			"description": "Hammer time resources",
+			"type": "resources",
+			"uuid": "ea91c516-de34-b1f4-3af5-ba4bd9f9ddff",
+			"version": [1, 2, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "45b77619-b2e6-bab4-8f22-7b13b67566b5",
+			"version": [1, 2, 0]
+		}
+	]
+}

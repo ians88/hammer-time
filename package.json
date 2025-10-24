@@ -1,0 +1,27 @@
+{
+  "name": "hammer-time",
+  "version": "1.0.0",
+  "description": "Hammer time Behavior Pack",
+  "main": "scripts/main.js",
+  "scripts": {
+    "build": "node scripts/prebuild.js && tsc",
+    "build:prod": "cross-env NODE_ENV=production node scripts/prebuild.js && tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "addon"
+  ],
+  "author": "Josuhaz",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@minecraft/common": "^1.2.0",
+    "@minecraft/server": "^2.2.0",
+    "@minecraft/vanilla-data": "^1.21.114"
+  }
+}
